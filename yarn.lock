@@ -5947,8 +5947,8 @@ telnet-client@1.2.8:
     bluebird "^3.5.4"
 
 terser@^5.15.0:
-  version "5.48.0"
-  resolved "https://registry.yarnpkg.com/terser/-/terser-5.48.0.tgz#8b391171cfbb7ac4a88f9f04ba1cfabc54f643db"
+  version "5.51.4"
+  resolved "https://registry.yarnpkg.com/terser/-/terser-5.51.4.tgz#b3874fdb414054ec2cb54522fef78c6773a0fc85"
   dependencies:
     "@jridgewell/source-map" "^0.3.3"
     acorn "^8.15.0"
